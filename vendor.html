@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Join as Vendor | Vencorpia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Vencorpia</div>
+  </nav>
+
+  <section class="hero">
+    <h1>Join as a Vendor</h1>
+    <p>Grow your business with Vencorpia</p>
+
+    <form class="plan-form">
+      <input type="text" placeholder="Vendor Name" required>
+      <input type="text" placeholder="Service Type (Catering, Decor, Venue)" required>
+      <input type="text" placeholder="City" required>
+      <input type="number" placeholder="Contact Number" required>
+
+      <button class="primary-btn">Register as Vendor</button>
+    </form>
+    <p id="successMsg" style="display:none; color:green; text-align:center;">
+  Vendor registered successfully!
+</p>
+
+  </section>
+<script>
+  document.querySelector("form").addEventListener("submit", function(e){
+    e.preventDefault();
+    document.getElementById("successMsg").style.display = "block";
+  });
+</script>
+
+</body>
+</html>
